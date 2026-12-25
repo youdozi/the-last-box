@@ -1,0 +1,24 @@
+THE LAST BOX
+A puzzle visual novel with three crossings and six endings.
+
+HOW IT WAS MADE
+This game was made mostly with generative AI, and we say so openly.
+
+OpenAI Codex (model gpt-6.3-astra) made the original game: the English story, the
+dialogue, the puzzles, the branches, and the program that draws the twelve pictures.
+
+Claude (Anthropic) made this version's player: the page and text system, saves, back-log
+and settings, the small movement laid over the pictures, the envelope and the ferry slip
+that are held up during the story, and all of the sound. The bell, the river, the ferry,
+the rooms and the theme tune are calculated by the code in sound.js while you play.
+There are no recordings, samples, or voices.
+
+THIRD-PARTY MATERIAL
+None is packed with the game: no game engine, code library, font file, picture, sound
+file or voice.
+Text is shown in a serif font already on your device, such as Georgia. The lettering
+inside the pictures was drawn with the Georgia font installed on the computer that made
+them. The makers of this game claim no rights in those fonts, and no font is included.
+
+PRIVACY
+The game works offline. It sends nothing. Saves and settings stay in your browser.
